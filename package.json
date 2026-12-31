@@ -1,0 +1,12 @@
+{
+  "name": "accessibility-baseline-audit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Accessibility baseline and repository architecture audit starter",
+  "scripts": {
+    "dev:client": "npm --prefix client run dev",
+    "dev:server": "npm --prefix server run dev",
+    "test": "npm --prefix server test",
+    "build": "npm --prefix client run build"
+  }
+}
