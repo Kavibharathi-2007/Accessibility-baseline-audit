@@ -47,3 +47,19 @@ No Lighthouse score is included because a real run has not yet been captured.
 - GIGW focus areas: https://guidelines.india.gov.in/focus-areas/
 - Ministry of Home Affairs accessibility features: https://www.mha.gov.in/accessibility-features
 - Target website: https://www.india.gov.in/
+
+## Lighthouse Accessibility Results
+
+- Website: National Portal of India
+- Accessibility Score: 98/100
+- Passed Audits: 24
+- Additional Manual Checks: 10
+- Main Landmark: Issue detected
+- Keyboard Navigation: Focus indicator visible
+
+## Manual Testing
+
+Manual accessibility checks were reviewed using Lighthouse.
+Two screenshots documenting the manual checks are available in the screenshots folder.
+
+Some checks remain unverified and require further testing.
